@@ -15,3 +15,5 @@ When we added the LED strip we started to hit the limit in terms of current draw
 We wanted to add a serial monitor and a servo to raise the party flags.  However, the power to the LED for the monitor and the servomoter power requirements were finally too much for the board and it started to reset on its own.  We added an extra 5 volt power supply just for the servo and LED back light and everything worked fine.
 
 When we started printing serial output messages based on each sensor's safety event, we ran into a problem with uploading the sketch to the board. It turned out to be a problem with adding three exclamation points in a string which causes problems with the analog output from the IDE.  We found a post related to this bug and other issues with uploading sketches here http://arduino.stackexchange.com/questions/13292/have-i-bricked-my-arduino-uno-problems-with-uploading-to-board.
+
+<https://github.com/ID6763Fall2016/partyboat/tree/master/Kimionis_Freeman>
