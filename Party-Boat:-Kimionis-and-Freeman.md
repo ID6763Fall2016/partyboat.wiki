@@ -1,8 +1,8 @@
 By John Kimionis and Colin Freeman.
 
-<iframe src="https://player.vimeo.com/video/181874919" width="800" height="450" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-<p><a href="https://vimeo.com/181874919">PartyBoat: overloading an Arduino board with sensors and outputs</a> from <a href="https://vimeo.com/user8622045">Colin Freeman</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+[![link to youtube video at https://www.youtube.com/watch?v=X3sz7cdMftE](https://www.youtube.com/watch?v=X3sz7cdMftE)](https://www.youtube.com/watch?v=X3sz7cdMftE)
 
+![image of party boat](https://github.com/ID6763Fall2016/partyboat/blob/master/Kimionis_Freeman/Party%20Boat%20with%20all%20the%20safe%20features.JPG)
 Introduction:
 
 The Goal of this project was to connect and combine as many sensors and outputs to an Atmega controller board as possible.  We started the project working with the Intel Galileo Version 1 board, which we dropped after about 1 hour of trying to debug the board's firmware and realizing that the total DC output current on all I/O lines was 80 mA.  This seemed problematic for the total number of inputs and outputs we had in mind.  John had an Arduino Mega clone board with many more outputs so we decided to work with that.
