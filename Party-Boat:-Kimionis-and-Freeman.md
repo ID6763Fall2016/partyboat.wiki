@@ -1,6 +1,6 @@
 By John Kimionis and Colin Freeman.
 
-[![image of party boat](https://github.com/ID6763Fall2016/partyboat/blob/master/Kimionis_Freeman/Party%20Boat%20with%20all%20the%20safe%20features.JPG)](https://www.youtube.com/watch?v=X3sz7cdMftE)
+[![image of party boat](https://github.com/ID6763Fall2016/partyboat/blob/master/Kimionis_Freeman/partyboatpic.jpg)](https://www.youtube.com/watch?v=X3sz7cdMftE)
 
 Introduction:
 
