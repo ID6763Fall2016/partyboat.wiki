@@ -6,4 +6,5 @@ On the first generation Galileo board, we wire the LED lights, soft potentiomete
 
 On the second generation Galileo board, the grove light sensor controls the buzzer and LCD display. If the room is dark, the LCD will light up and buzzer will play a song, and the party starts.
 
-Link to wiki for Kimionis and Freeman <https://github.com/ID6763Fall2016/partyboat/wiki/Party-Boat:-Kimionis-and-Freeman>
+## Link to wiki for Kimionis and Freeman
+<https://github.com/ID6763Fall2016/partyboat/wiki/Party-Boat:-Kimionis-and-Freeman>
